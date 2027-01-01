@@ -40,6 +40,11 @@
 | 06-kirito-cafe-daily.webp | 日常换装 | 明亮咖啡馆，米白针织长裙，双手捧茶 | 候选图，待 Crane 审核 |
 | 07-kirito-terrace-dusk.webp | 黄昏场景 | 城堡露台三分之二身，紫橙黄昏天空 | 候选图，待 Crane 审核 |
 
+![04 基准全身](04-kirito-baseline-hall.webp)
+![05 侧面半身](05-kirito-side-window.webp)
+![06 日常换装](06-kirito-cafe-daily.webp)
+![07 黄昏场景](07-kirito-terrace-dusk.webp)
+
 ### 身份词（Kirito 4 张共用，逐字）
 
 - EN: Photorealistic vertical portrait of an adult woman, about 26 years old, long wavy pink hair falling to her waist, small curved pink horns, pointed ears, vivid purple eyes with slightly upturned outer corners, red lips, fair skin, pink bat wings folded behind her back, slender tail with a heart-shaped tip, elegant deep burgundy velvet long gown with lace trim, fully modest coverage, lazy elegant and playfully dangerous expression, extremely detailed, no text, no watermark.
