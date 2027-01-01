@@ -1,0 +1,4 @@
+name: character-image-generation
+version: 1.0.0
+description: 人物图片生成
+entry: SKILL.md
