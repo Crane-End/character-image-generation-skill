@@ -29,16 +29,16 @@
 
 建议复现实验时补充：模型/工具名称、生成日期、每次输入的参考图、完整提示词、候选总数、失败候选、用户确认状态，以及身份/任务/画质三项独立评价。
 
-## Kirito 生成（2027-01-01，待 Crane 审核）
+## Kirito 生成（2027-01-01，已审核入库）
 
 同一人物绯樱（成年 26 岁，粉色大波浪及腰、粉色犄角、尖耳、紫色上挑眼、红唇、白皙皮肤、粉色蝠翼、心形尾尖），以 01-baseline.webp 为身份基准图锁脸生成，服装端庄。
 
 | 文件 | 类型 | 内容 | 状态 |
 |---|---|---|---|
-| 04-kirito-baseline-hall.webp | 基准全身 | 暗厅正面全身，深酒红丝绒长裙，紫色氛围光 | 候选图，待 Crane 审核 |
-| 05-kirito-side-window.webp | 侧面半身 | 城堡拱窗边侧面半身，月光轮廓光 | 候选图，待 Crane 审核 |
-| 06-kirito-cafe-daily.webp | 日常换装 | 明亮咖啡馆，米白针织长裙，双手捧茶 | 候选图，待 Crane 审核 |
-| 07-kirito-terrace-dusk.webp | 黄昏场景 | 城堡露台三分之二身，紫橙黄昏天空 | 候选图，待 Crane 审核 |
+| 04-kirito-baseline-hall.webp | 基准全身 | 暗厅正面全身，深酒红丝绒长裙，紫色氛围光 | 用户选定图 |
+| 05-kirito-side-window.webp | 侧面半身 | 城堡拱窗边侧面半身，月光轮廓光 | 用户选定图 |
+| 06-kirito-cafe-daily.webp | 日常换装 | 明亮咖啡馆，米白针织长裙，双手捧茶 | 用户选定图 |
+| 07-kirito-terrace-dusk.webp | 黄昏场景 | 城堡露台三分之二身，紫橙黄昏天空 | 用户选定图 |
 
 ![04 基准全身](04-kirito-baseline-hall.webp)
 ![05 侧面半身](05-kirito-side-window.webp)
