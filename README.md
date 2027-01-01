@@ -22,7 +22,7 @@
 - 项目快照，中断后可恢复
 - 30 大类 / 495 条目录，稳定 ID
 
-当前版本：**v1.5.2**（2027-01-01）。示例彩蛋在 `examples/succubus/`。
+当前版本：**v1.5.2**（2027-01-01）。示例彩蛋在 `examples/succubus/`，同一人物绯樱七张图，提示词全公开。
 
 ---
 
@@ -97,7 +97,7 @@ The suggested 8/10 identity and craft thresholds are internal editorial criteria
 ## Install
 
 1. Download the ZIP or clone the repository.
-2. Place the complete `character-image-generation/` folder in the skill directory supported by your assistant platform.
+2. Place the complete `same-face-character/` folder (formerly `character-image-generation/`) in the skill directory supported by your assistant platform.
 3. Preserve `SKILL.md`, `references/`, and `examples/`.
 4. Enable the skill using the host platform's instructions.
 

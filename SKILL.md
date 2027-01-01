@@ -1,5 +1,5 @@
 ---
-name: character-image-generation
+name: same-face-character
 description: A reference-led character creation and visual asset workflow for creating, maintaining, evaluating, and resuming consistent adult fictional characters. Use for character profiles, baseline approval, image generation, controlled variations, failure recovery, quality acceptance, reference-library management, project ledgers, and interrupted-project continuation.
 ---
 
