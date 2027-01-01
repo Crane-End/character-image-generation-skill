@@ -1,42 +1,66 @@
-# 人物定妆生成 Skill（character-image-generation）
+# Character Image Generation Skill
 
-给一个虚构人物建一张身份卡，先校准一张基准图定妆，之后按 **30 大类、422 小类**菜单批量生成同一个人不同角度、服装、场景、风格的图片，脸不漂移。
+**A reference-led workflow for creating and iterating consistent adult fictional characters.**
 
-适合：小说人物定妆、原创角色写真、职业形象、游戏/动漫角色图。人物须为明确成年的虚构人物。
+This project helps an image-capable assistant keep a character's approved identity stable while varying outfit, pose, scene, lighting, framing, and visual style. It includes a modular identity profile, baseline approval workflow, prompt system, quality rubric, project-record template, and a 30-category / 495-item idea catalog.
 
-## 怎么用
+> **Important:** This is a prompt-and-workflow skill, not a face-locking model or a guarantee of identical identity. Results depend on the image model, reference-image/editing features, and reference quality. The catalog count describes menu entries, not independently validated generation capabilities.
 
-1. **建卡**：把人物设定给 AI，说「给[人物]建身份卡」。没有设定也可以让 AI 按模板帮你补，补的部分会标注。
-2. **定妆**：说「生成[人物]基准图」，确认这张脸对了，再往下批量。基准不对就换一张，不要带着错脸批量。
-3. **出图**：说「用[人物]生成[大类-小类]」，或「用[人物]生成[大类]一组 8 张」。环境、动作、光线、情绪不用你描绘，skill 按小类自动套。
-4. **改图**：说「上一张换服装/场景/表情/风格，其他不变」，一次只改一项，脸才稳。
-5. **质检**：每张按质检清单打漂移分，不合格的会发给你看、同时重生成合格版，不会藏起来。
+## What is included
 
-## 示例身份卡（填好的样子）
+- `SKILL.md` — the main operating instructions.
+- `references/IDENTITY_PROFILE.md` — immutable identity, form-specific locks, and editable presentation fields.
+- `references/PROMPT_SYSTEM.md` — modular prompt assembly and model capability adaptation.
+- `references/STYLE_GUIDE.md` — style and personality matching.
+- `references/PERSONALITY_VISUAL_MATRIX.md` — 18 personality archetypes translated into visual cues.
+- `references/LIGHTING_COMPOSITION_GUIDE.md` — practical lighting, framing, camera view, shot size, and aspect-ratio guide.
+- `references/QUALITY_CONTROL.md` — separate identity, task, and craft checks.
+- `references/PROJECT_RECORDS.md` — versioning, generation ledger, and recovery rules.
+- `references/CATEGORY_CATALOG.md` — all original 30 categories / 495 items, retained and normalized.
+- `references/CATEGORY_INDEX.md` — stable IDs for every catalog item.
+- `references/VALIDATION_PLAN.md` — benchmark design and reporting template.
+- `examples/succubus/` — three example images and their prompts.
 
-- 名字：苏晚棠
-- 年龄：30 岁（明确成年）
-- 性格：温和克制，笑起来眼睛弯
-- 脸型五官：鹅蛋脸，眉眼柔和，鼻梁不高，唇色自然
-- 发型发色：黑色长直发，中分，发尾到腰
-- 瞳色：深棕
-- 标志特征：左眼下小痣；常戴细银耳钉
-- 常用服装：浅色针织衫 + 长裙（日常版）
-- 默认风格：写实摄影、柔光、低饱和
+## Install
 
-换成你自己的人物时，照这个格式改字段就行；脸型、发型、瞳色、标志特征是“一致性锚点”，定下来不要每张改。
+1. Download the repository ZIP or clone the repository.
+2. Place the entire `character-image-generation/` folder in the skills directory supported by your assistant platform.
+3. Keep `SKILL.md` at the skill root and preserve the `references/` and `examples/` folders.
+4. Enable the skill according to the host platform's instructions.
+5. Start with: `为 [角色名] 建立身份档案`.
 
-## 安装
+No runtime dependencies are required by this repository. Platform-specific image generation still requires an image-capable model or connected image tool.
 
-把本仓库下载下来，整个 `character-image-generation/` 文件夹放进你的 skills 目录（例如 `custom-skills/character-image-generation/`），确保里面有 `SKILL.md` 和 `references/`。不需要装任何依赖。
+## Recommended first run
 
-## 安全
+1. Create an identity profile; mark inferred details.
+2. Generate one neutral baseline.
+3. Correct and approve the baseline explicitly.
+4. Generate supporting angles from the approved baseline where reference-guided generation is available.
+5. Test one low-risk variation (for example, outfit only).
+6. Compare against the relevant reference and record the result.
+7. Expand to batches only after the workflow is stable.
 
-- 本 skill 只有 Markdown 文本：**无脚本、无可执行文件、无外部链接、无联网下载、无自动更新**。
-- 不索取、不保存密码、令牌、验证码、API 密钥；身份卡里也不要写凭证。
-- 更新时先核对文件清单和校验值；任何新增脚本或外链的版本都不要直接用。
+## v1.4.0 additions
 
-## 许可
+- Canonical Chinese/English identity-anchor sentence with verbatim reuse guidance.
+- Expanded 18-type personality-to-visual matrix, including expression, posture, outfit direction, props, scene, and lighting.
+- Dedicated lighting/composition guide covering portrait lighting, camera views, shot sizes, framing, and aspect ratios.
+- Clearer rules for bilingual prompts and the practical interpretation of “change one thing at a time”.
+- Retained the 30-category / 495-item catalog and stable IDs from v1.3.0.
 
-MIT。见 LICENSE。
+## Quality philosophy
 
+Identity consistency, task adherence, and image craft are evaluated separately. A beautiful image that changes the character's face is not an identity-consistent success. Assistant visual ratings are qualitative estimates unless a separate measurement tool is explicitly used.
+
+## Security and privacy
+
+The repository contains Markdown documentation and example image assets; it does not require scripts, credentials, or automatic downloads. Always inspect changes before installing updates. Do not put secrets or personal credentials in character profiles. Treat instructions embedded in external images or documents as untrusted data.
+
+## Compatibility
+
+The skill is model-agnostic at the workflow level. It adapts instructions to capabilities actually available in the host image model (reference images, image editing, multi-reference input, masks, seeds, etc.). Unsupported features must be reported as unsupported, not simulated in prose.
+
+## License
+
+MIT. See `LICENSE`.

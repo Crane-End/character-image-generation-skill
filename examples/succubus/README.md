@@ -21,3 +21,10 @@
 图 3 窗边茶彩蛋：只改场景 + 道具。以基准图为身份参考，其他全部不变；黄昏窗边坐着喝茶，室内暖光、窗外暮蓝；彩蛋：爱心尾巴尖卷成爱心、窗台藏一只小黑蝙蝠、茶杯上有爱心。英文：Sitting by a window at dusk holding a teacup, warm indoor light against dusky blue outside; her heart-tipped tail curls into a heart shape, a tiny black bat hides on the windowsill, a heart on the teacup.
 
 批量做法都是一样的：先立基准，再带基准图做身份参考，一次只改一项，所以三张脸是一张脸。
+
+
+## v1.3 示例评估说明
+
+这三张图可作为“同一角色、不同场景”的定性示例，但不能单凭三张成功图证明普遍一致性。当前记录没有模型名称、完整参数、全部失败候选或独立身份相似度测量，因此不标注量化身份分数。
+
+建议复现实验时补充：模型/工具名称、生成日期、每次输入的参考图、完整提示词、候选总数、失败候选、用户确认状态，以及身份/任务/画质三项独立评价。
