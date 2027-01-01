@@ -1,5 +1,31 @@
 # Character Image Generation Skill
 
+## 中文介绍
+
+**一套基于生命周期的成人虚构人物创作工作流：创建、维护、评估、恢复，换场景尽量不换脸。**
+
+这个项目不只是提示词集合。它覆盖人物建档、身份档案、基准图确认、参考图管理、受控生成、失败恢复、质量审核、作品准入、项目台账和中断恢复。
+
+> **能力边界：** 这是文档与工作流 skill，不是锁脸模型，不能保证像素级一致或跨模型一致。实际效果取决于生图工具、参考图、编辑功能和任务难度。
+
+核心能力：
+
+- 身份档案四级锁定 + 规范锚点句
+- 主基准图确认 + 派生参考图审核
+- 模块化提示词 + 模型能力适配
+- 18 型性格视觉矩阵 + 光线构图指南
+- 失败分类 F01–F12、定向重试、D0–D6 降级阶梯
+- 身份、任务、工艺三项独立质量检查
+- 规范资产状态（带中文标签），状态与用途分开
+- 正式示例与参考图的准入门槛
+- 唯一 ID + 生成/失败/资产三本台账
+- 项目快照，中断后可恢复
+- 30 大类 / 495 条目录，稳定 ID
+
+当前版本：**v1.5.2**（2027-01-01）。示例彩蛋在 `examples/succubus/`，同一人物绯樱七张图，提示词全公开。
+
+---
+
 **A lifecycle-based workflow for creating, maintaining, evaluating, and resuming consistent adult fictional characters.**
 
 This project is designed as more than a prompt collection. It covers character intake, identity profiling, baseline approval, reference management, controlled generation, failure recovery, quality review, asset admission, project records, and interruption recovery.
