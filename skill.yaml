@@ -1,4 +1,4 @@
 name: character-image-generation
-version: 1.4.0
-description: 通用人物身份一致性图片生成工作流（30类495条目、身份锚点、性格视觉映射、提示词与质检）
+version: 1.5.2
+description: 通用人物创作与视觉资产管理工作流，覆盖身份定妆、持续生成、失败降级、质量准入、台账追踪和项目恢复（30类495条目）
 entry: SKILL.md

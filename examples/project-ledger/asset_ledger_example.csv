@@ -1,0 +1,2 @@
+﻿asset_id,candidate_id,asset_type,status,approved_role,source_reference_ids,profile_version,approved_by,approved_at,file_path,supersedes_asset_id,notes
+ASSET-0042,CAND-0025-02,image,SELECTED_ARTWORK,final artwork,REF-0001;REF-0003,2.1.0,user,2027-01-01,outputs/GEN-0025-candidate-02.png,,Illustrative row; replace with verified project data

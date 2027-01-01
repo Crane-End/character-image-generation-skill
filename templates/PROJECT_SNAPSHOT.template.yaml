@@ -1,0 +1,18 @@
+snapshot_id: SNAP-YYYYMMDD-01
+project_id: PROJECT-0001
+character_id: CHAR-0001
+form_id: FORM-001
+profile_version: 1.0.0
+project_stage: intake
+last_completed_generation: null
+last_candidate_id: null
+primary_reference: null
+approved_references: []
+provisional_references: []
+pending_tasks: []
+failed_or_blocked: []
+next_action: "填写下一步动作"
+model_tool: "not recorded"
+known_capability_limits: []
+files_verified_at_snapshot: []
+snapshot_status: "exported; persistence not implied"

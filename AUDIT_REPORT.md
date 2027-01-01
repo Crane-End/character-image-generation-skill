@@ -1,54 +1,42 @@
-# v1.4.0 审查与合并报告
+# v1.5.2 Release Audit Report
 
-## 审查对象
+## Release purpose
 
-- 用户上传的 `character-image-generation-skill-v1.3.zip`
-- 本项目此前整理的专业版 v1.3.0
-- 本次输出：Character Image Generation v1.4.0
+v1.5.2 is a documentation-maintenance release. It reduces duplicated guidance, clarifies document ownership, and aligns the repository index and release records. It does not claim improved image-model performance.
 
-## 对用户原版的评价
+## Base and retained assets
 
-用户原版有明确的实用经验，尤其是：
-1. **锚点句原样复述**：把角色的脸型、发型、瞳色和标志特征整理成固定句，降低每次提示词改写造成的语义漂移。
-2. **中英逐段提示词**：适合需要双语留档、跨语言模型尝试或团队协作的流程。
-3. **18 型性格视觉映射**：把抽象性格落到表情、姿态、服装、道具、场景与光线，便于直接生成。
-4. **光影与景别经验**：针对日常、战斗、雪景、夜景和推广图给出可执行的构图方向。
-5. **创作流程清晰**：先建卡、再定妆、再变体、再检查和登记，用户容易上手。
+- Base: the user-provided v1.5.1 archive.
+- Retained all 30 catalog categories and 495 catalog entries with their stable IDs.
+- Retained all three original example images and their notes.
+- Retained the populated example ledgers and blank project/ledger templates.
+- Retained the canonical F01–F12 failure taxonomy and ten canonical asset statuses.
 
-## 本次采纳与改造
+## Changes in v1.5.2
 
-| 用户原版做法 | v1.4.0 处理 |
-|---|---|
-| 锚点句固定并原样复述 | 纳入身份档案和提示词系统，增加中英双语版本、确认状态和修改流程；明确这只是提示词管理策略，不是模型锁脸保证 |
-| 中英逐段对照 | 纳入可选双语模板；增加防止中英重复描述产生冲突的规则 |
-| 18 种性格类型 | 新增 `PERSONALITY_VISUAL_MATRIX.md`，扩展为表情/眼神、姿态、服装倾向、道具、场景与光线六个维度，并加入防刻板化规则 |
-| 日常/战斗/雪景/夜景光线反差 | 新增 `LIGHTING_COMPOSITION_GUIDE.md`，系统整理光线类型、风险、景别、机位、构图和画幅 |
-| 推广图脸部约占三分之一 | 改为任务相关的构图参考，不作为所有半身图的硬指标 |
-| 每次只改一项 | 保留为诊断默认值；允许用户明确要求的相关变量组成一个任务包，失败时再拆分定位原因 |
-| 身份评分固定权重与百分比 | 不照搬为“客观脸部相似度”。保留结构化身份核查，但统一标注为视觉启发式评估；没有真实测量工具时不报告生物识别百分比 |
+1. Updated `INDEX.md` to v1.5.2 and clarified the repository's document hierarchy.
+2. Made `PERSONALITY_VISUAL_MATRIX.md` the single authoritative personality-to-visual mapping reference.
+3. Refocused `STYLE_GUIDE.md` on visual style selection and transfer safeguards; removed duplicated personality lists and directed readers to the authoritative matrix.
+4. Rewrote this audit report as a concise release record, removing repeated historical merge narratives.
+5. Removed the duplicated trailing v1.5.0 merge note from `CHANGELOG.md` and added the v1.5.2 maintenance entry.
+6. Updated `skill.yaml` to version 1.5.2.
 
-## 继承自专业版 v1.3.0 的核心架构
+## Validation performed
 
-- 身份锁、形态锁、默认呈现、场景变量四层分离。
-- 主基准审批、派生角度图复核和参考图优先级。
-- 模型能力适配：只使用当前图像工具实际支持的参考图、编辑、蒙版、种子等功能。
-- 身份一致性、任务遵循、图像工艺三轴质检。
-- 项目版本、文件命名、生成台账、失败恢复和验证计划。
-- 30 大类 / 495 条目稳定 ID 目录。
+- Enumerated the extracted repository and checked the ZIP member count.
+- Checked ZIP integrity with the archive test function.
+- Checked that all 30 catalog categories and 495 item IDs remain present and that item IDs are unique.
+- Checked that the three original WebP example images remain present.
+- Checked Markdown relative links and repository-local file references for missing targets.
+- Checked release-version declarations for consistency.
 
-## 数量核对
+## Not performed / known limits
 
-用户上传包中的说明写“30 大类、422 小类”，但实际分类目录含有多条目同一行的情况，按行统计会漏项。完整解析后是 **30 个分类、495 个实际编号条目**。v1.4.0 沿用稳定 ID 索引，不再使用旧的 422 数字。
+- No cross-model image-generation stress test was performed.
+- No biometric or face-recognition similarity measurement was performed.
+- The 495 catalog entries were counted and ID-checked, not individually tested in image generation.
+- Documentation cleanup does not guarantee identity consistency or model capability.
 
-## 验证状态与诚实边界
+## Release assessment
 
-- 已完成：ZIP 结构、Markdown/YAML 文件存在性、分类索引数量与唯一 ID 检查。
-- 未完成：跨图像模型的实际生成压力测试、不同模型的身份一致性统计、独立人脸相似度测量。
-- 三张示例图可作为工作流示例，但不足以证明跨场景、跨模型的普遍一致性。
-- v1.4.0 是文档、提示词体系和工作流升级，不应宣传为图像模型本身能力升级或保证锁脸。
-
-## 文件安全与兼容性
-
-- 保持纯文档与示例素材结构，不增加脚本、可执行程序、自动联网下载或密钥需求。
-- 保留 MIT LICENSE 和现有示例素材。
-- `skill.yaml`、README、CHANGELOG 与主技能文件统一到 v1.4.0。
+The repository is more concise in its style/personality guidance and release records. Core operational rules, examples, catalog content, and templates are retained. The release remains a documentation and workflow skill, not a face-locking model.

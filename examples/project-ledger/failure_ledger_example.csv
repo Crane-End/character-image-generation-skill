@@ -1,0 +1,2 @@
+﻿failure_id,generation_id,candidate_id,failure_codes,visible_evidence,suspected_cause,confidence,retry_level,change_made,retry_result,final_resolution
+FAIL-0003,GEN-0026,CAND-0026-01,F01;F02,Face proportions drifted in strong profile angle,No approved profile reference; high angle change,MEDIUM,D1 then D2+D3,Used closest approved three-quarter ref; simplified to half-body mild three-quarter,Improved; identity and task passed,Profile view remains unvalidated; create and review dedicated profile reference
